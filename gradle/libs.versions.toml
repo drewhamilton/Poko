@@ -2,12 +2,12 @@
 
 androidx-compose-runtime = "1.13.0"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinCompileTesting = "1.6.0"
 # https://central.sonatype.com/artifact/dev.zacsweers.kctfork/core/versions:
-kotlinCompileTestingFork = "0.14.0"
+kotlinCompileTestingFork = "0.16.0"
 # https://github.com/google/ksp/releases:
-ksp = "2.3.14"
+ksp = "2.3.15"
 android = "9.5.3"
 
 [libraries]
